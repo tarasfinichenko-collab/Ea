@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інтерактивна вебсторінка</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Інтерактивна вебсторінка</h1>
+
+       
+        <section class="card">
+            <h2 id="dynamicHeading">Початковий заголовок</h2>
+            <p class="description">Натисни кнопку нижче, щоб змінити текст, колір та розмір заголовка без перезавантаження сторінки.</p>
+            <button id="changeTextBtn" type="button">Змінити текст</button>
+        </section>
+
+        
+        <section class="card">
+            <h2>Знайомство та валідація</h2>
+            <div class="input-group">
+                <label for="nameInput">Введіть ваше ім'я:</label>
+                <input type="text" id="nameInput" placeholder="Наприклад: Тарас">
+            </div>
+            <div class="buttons">
+                <button id="greetBtn" type="button">Привітатися</button>
+                <button id="clearBtn" type="button" class="btn-secondary">Очистити</button>
+            </div>
+            <p id="message" class="message"></p>
+        </section>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
