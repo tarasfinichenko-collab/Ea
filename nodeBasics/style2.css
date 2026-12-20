@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f5;
+    color: #333333;
+    margin: 0;
+    padding: 30px 15px;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 520px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #d1d9e6;
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-top: 0;
+    margin-bottom: 24px;
+    font-size: 26px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label,
+.group-label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #2d3748;
+}
+
+.inline-label {
+    display: inline-flex;
+    align-items: center;
+    font-weight: normal;
+    margin-right: 16px;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.checkbox-label input {
+    margin-right: 8px;
+    width: auto;
+}
+
+.radio-group input {
+    margin-right: 6px;
+    width: auto;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 2px solid #cbd5e0;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #2c5282;
+}
+
+.password-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-toggle {
+    background-color: #edf2f7;
+    color: #2d3748;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    padding: 0 12px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.btn-toggle:hover {
+    background-color: #e2e8f0;
+}
+
+
+.is-valid {
+    border-color: #2f855a !important;
+    background-color: #f0fff4;
+}
+
+.is-invalid {
+    border-color: #c53030 !important;
+    background-color: #fff5f5;
+}
+
+.error-message {
+    display: block;
+    color: #c53030;
+    font-size: 13px;
+    margin-top: 4px;
+    min-height: 16px;
+}
+
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.btn-submit,
+.btn-reset {
+    flex: 1;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit {
+    background-color: #2c5282;
+    color: #ffffff;
+}
+
+.btn-submit:hover {
+    background-color: #1e3a5f;
+}
+
+.btn-reset {
+    background-color: #718096;
+    color: #ffffff;
+}
+
+.btn-reset:hover {
+    background-color: #4a5568;
+}
+
+
+.success-banner {
+    margin-top: 18px;
+    margin-bottom: 0;
+    text-align: center;
+    font-weight: bold;
+    color: #2f855a;
+    background-color: #f0fff4;
+    border: 1px solid #9ae6b4;
+    padding: 10px;
+    border-radius: 6px;
+    display: none;
+}
+
+.success-banner.visible {
+    display: block;
+}

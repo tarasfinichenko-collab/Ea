@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма реєстрації</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Реєстрація користувача</h1>
+
+        <form id="registrationForm" novalidate>
+            
+            <div class="form-group">
+                <label for="name">Ім'я *</label>
+                <input type="text" id="name" name="name" placeholder="Введіть ваше ім'я">
+                <small class="error-message" id="nameError"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="example@mail.com">
+                <small class="error-message" id="emailError"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="password">Пароль *</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" name="password" placeholder="Мінімум 6 символів">
+                    <button type="button" id="togglePassword" class="btn-toggle">Показати</button>
+                </div>
+                <small class="error-message" id="passwordError"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="confirmPassword">Підтвердження пароля *</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Повторіть пароль">
+                <small class="error-message" id="confirmPasswordError"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="eventType">Тип події</label>
+                <select id="eventType" name="eventType">
+                    <option value="workshop">Майстер-клас</option>
+                    <option value="lecture">Лекція</option>
+                    <option value="conference">Конференція</option>
+                </select>
+            </div>
+
+            
+            <div class="form-group">
+                <span class="group-label">Формат участі</span>
+                <div class="radio-group">
+                    <label class="inline-label">
+                        <input type="radio" name="format" value="online" checked> Online
+                    </label>
+                    <label class="inline-label">
+                        <input type="radio" name="format" value="offline"> Offline
+                    </label>
+                </div>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="about">Кілька слів про себе</label>
+                <textarea id="about" name="about" rows="3" placeholder="Необов'язкове поле..."></textarea>
+            </div>
+
+            
+            <div class="form-group">
+                <label class="inline-label checkbox-label">
+                    <input type="checkbox" id="terms" name="terms">
+                    <span>Я погоджуюся з умовами використання *</span>
+                </label>
+                <small class="error-message" id="termsError"></small>
+            </div>
+
+           
+            <div class="buttons">
+                <button type="submit" class="btn-submit">Надіслати</button>
+                <button type="button" id="resetBtn" class="btn-reset">Очистити</button>
+            </div>
+
+            
+            <p id="formSuccess" class="success-banner"></p>
+        </form>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
